@@ -1,0 +1,55 @@
+body{
+    background-color: darkslateblue;
+    color: antiquewhite;
+    font-family: 'Segoe UI';
+    max-width: 3300px;
+    margin: 0 auto;
+    padding: 15px;
+}
+
+header{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center
+}
+
+section{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+}
+
+li{
+    display: flex;
+    margin: 40px;
+}
+
+.imgtopo{
+    width: 450px;
+    height: 120px;
+}
+.imgbottom{
+    width: 800px;
+    height: 300px;
+}
+
+a:hover{
+    color: crimson;
+}
+
+input{
+    border-radius: 15px;
+    border: none;
+}
+#btn-enviar{
+    width: 100px;
+    height: 30px;
+    background-color: blueviolet;
+    font-weight: bold;
+    color: antiquewhite;
+}
+#btn-enviar:hover{
+    cursor: pointer;
+}

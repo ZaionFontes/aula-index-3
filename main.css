@@ -1,0 +1,71 @@
+body{
+    background-color: rgb(36, 45, 68);
+    color: aliceblue;
+    font-family: 'segoe UI';
+    margin: 0% auto;
+    
+    background-image: url(https://br.freepik.com/fotos-vetores-gratis/background-retro);
+}
+
+#segunda-sessão{
+    background-color:rgb(37, 33, 61); ;
+}
+
+header{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.container{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+    max-width: 900px;
+    margin: 0 auto;
+    
+}
+
+
+section{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+}
+
+li{
+    display: inline;
+    margin: 40px;
+}
+
+.imgtopo{
+    width: 450px;
+    height: 120px;
+}
+.imgbottom{
+    width: 800px;
+    height: 300px;
+    
+}
+a:hover{
+    color: crimson;
+}
+
+input{
+    border-radius: 15px;
+    border: none;
+}
+#btn-enviar{
+    width: 100px;
+    height: 30px;
+    background-color: blueviolet;
+    font-weight: bold;
+    color: antiquewhite;
+}
+
+#btn-enviar:hover{
+    cursor: pointer;
+}

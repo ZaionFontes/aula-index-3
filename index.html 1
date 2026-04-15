@@ -1,0 +1,32 @@
+ <!DOCTYPE html>
+ <html>
+ <head>
+    <meta charset='utf-8'>
+    <meta http-equiv='X-UA-Compatible' content='IE=edge'>
+    <title>Page Title</title>
+    <meta name='viewport' content='width=device-width, initial-scale=1'>
+    <link rel='stylesheet' type='text/css' media='screen' href='styles/index.css'>
+    <script src='main.js'></script>
+ </head>
+ <body style="background-color: rgb(27, 90, 173);">
+    <h2 style="color: rgb(2, 204, 255);">WARHAMMER 40K</h2>
+    <h1>Space Marine</h1>
+   <p>Identificação: <strong style="color: crimson;">Titus</strong></p>
+   <p>Patente: <strong style="color: crimson;">Tenente</strong></p>
+   <p>Relatório de status: <strong style="color: crimson;"
+    >Primaris</strong></p>
+   <p>Capitulo <b><strong style="color: burlywood;">Ultra Marines</strong></b></p>
+   <p>Primarca do capitulo <br><strong style="color: burlywood;">Robout Guilhiman</strong></p>
+
+<form>
+<p>- Lista de armamento:</p>
+    <li>
+        <ul>Pistola bolter</ul>
+        <ul>Rifle bolter pesado</ul>
+        <ul>Power armor</ul>
+    </li>
+    <img src="assets/titus.jfif">
+
+</form>
+ </body>
+ </html>
